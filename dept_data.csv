@@ -1,0 +1,10 @@
+dept_id,dept_name,location,department_head,business_unit
+101,Data & Analytics,Hyderabad,Madhavi Rao,Technology
+102,Finance,Pune,Suresh Nair,Corporate
+103,Human Resources,Bengaluru,Kiran Das,Corporate
+104,Engineering,Chennai,Vivek Menon,Technology
+105,Sales,Mumbai,Ritu Sharma,Business
+106,Marketing,Pune,Anil Mehta,Business
+107,Operations,Hyderabad,Shalini Patel,Operations
+108,Customer Support,Bengaluru,Joseph Mathew,Operations
+109,Legal,Mumbai,Nandita Bose,Corporate
