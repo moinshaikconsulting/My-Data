@@ -1,0 +1,26 @@
+emp_id,emp_name,gender,date_of_birth,hire_date,dept_id,city,salary,email,employment_status
+1001,Aarav Sharma,Male,1995-04-12,2021-06-14,101,Hyderabad,65000,aarav@example.com,Active
+1002,Priya Reddy,Female,1993-11-23,2019-02-18,102,Pune,82000,priya@example.com,Active
+1003,Rahul Verma,Male,1998-07-05,2022-09-01,103,Bengaluru,58000,rahul@example.com,Active
+1004,Sneha Iyer,Female,1992-01-17,2018-04-09,101,Hyderabad,91000,sneha@example.com,Active
+1005,Mohammed Faisal,Male,1990-09-30,2016-12-12,104,Chennai,105000,faisal@example.com,Active
+1006,Ananya Das,Female,1997-03-08,2023-01-16,105,Pune,52000,ananya@example.com,Active
+1007,Karthik Rao,Male,1994-12-19,2020-07-20,102,Bengaluru,78000,karthik@example.com,Active
+1008,Meera Nair,Female,1996-06-25,2021-10-04,103,Hyderabad,69000,meera@example.com,Active
+1009,Vikram Singh,Male,1989-02-14,2015-08-03,104,Mumbai,118000,vikram@example.com,Active
+1010,Divya Kumar,Female,1999-10-11,2024-02-05,105,Chennai,48000,divya@example.com,Probation
+1011,Arjun Patel,Male,1991-05-27,2017-03-13,101,Pune,97000,arjun@example.com,Active
+1012,Neha Gupta,Female,1995-08-16,2022-05-23,102,Mumbai,73000,neha@example.com,Active
+1013,Sanjay Rao,Male,1987-12-02,2012-11-19,104,Hyderabad,132000,sanjay@example.com,Active
+1014,Ishita Bose,Female,2000-04-29,2024-07-01,103,Bengaluru,45000,ishita@example.com,Probation
+1015,Rohan Mehta,Male,1993-09-09,2019-09-16,106,Pune,86000,rohan@example.com,Active
+1016,Pooja Menon,Female,1998-02-21,2023-06-12,106,Chennai,56000,pooja@example.com,Active
+1017,Aditya Kulkarni,Male,1996-11-07,2021-01-11,107,Mumbai,71000,aditya@example.com,Active
+1018,Farah Khan,Female,1994-07-13,2018-10-22,107,Hyderabad,93000,farah@example.com,Active
+1019,Nikhil Joshi,Male,1997-01-31,2022-12-05,108,Bengaluru,61000,nikhil@example.com,Active
+1020,Tanya Roy,Female,1992-06-03,2017-06-26,108,Pune,99000,tanya@example.com,On Leave
+1021,Manoj Kumar,Male,1990-03-18,2016-05-02,101,Chennai,110000,manoj@example.com,Active
+1022,Ayesha Ali,Female,1999-12-24,2023-11-20,105,Hyderabad,50000,ayesha@example.com,Active
+1023,Dev Malhotra,Male,1995-02-09,2020-03-30,102,Mumbai,80000,dev@example.com,Active
+1024,Kavya Shetty,Female,1998-08-28,2022-08-15,103,Pune,63000,kavya@example.com,Active
+1025,Ritesh Shah,Male,1988-10-06,2014-01-06,104,Bengaluru,125000,ritesh@example.com,Active
